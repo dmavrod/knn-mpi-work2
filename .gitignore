@@ -2,3 +2,7 @@ starter/readdata
 *.o
 *.out
 *.mat
+src/knn
+src/pingpong
+src/test_kernel
+src/test_kernel_small
